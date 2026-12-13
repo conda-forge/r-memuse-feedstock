@@ -3,7 +3,7 @@
 
 package:
   name: r-memuse
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 906fdff665e2aed0e98ee3181233a5c62bd521abfce6ab1cb215c71c95d12620
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
